@@ -15,7 +15,7 @@ We will only be working towards making the application compatible with windows. 
 ## Feasibility
 * **Story and Flow** - Keith Mitchell will be responsible for the story and flow of the game as he has done extensive research on such things and has created multiple different stories in the past.
 * **Technical Aspects** - All team members should be proficient with C# as the class requirements for the course have multiple classes heavily involved with said language.
-* ** Deadlines** - Deadlines should easily be met with four individuals proficient with the language used to make the project.
+* **Deadlines** - Deadlines should easily be met with four individuals proficient with the language used to make the project.
 ## Risks
 * inclement weather preventing team meetings could prevent meeting deadlines
 * reception of the project will be entirely based on ones interest in said genre
