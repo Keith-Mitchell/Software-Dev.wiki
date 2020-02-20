@@ -1,8 +1,8 @@
 User Stories and Prioritization
 
-# **1:** Iteration 1
+# **1.** Iteration 1
 
-**Title:** Baseline Project
+## **Title:** Baseline Project
 
 **Priority:** 1
 
@@ -10,9 +10,7 @@ User Stories and Prioritization
 
 As a gamer, I want challenge so that I may have fun.
 
-# **2:** Iteration 2
-
-**Title:** Story Creation
+## **Title:** Story Creation
 
 **Priority:** 1
 
