@@ -18,7 +18,7 @@ As an end-user, I want an easy-to-use interface so that I can keep my mind on th
 
 As a gamer, I want a story that will keep me engaged.
 
-# **1.** Iteration 2
+# **2.** Iteration 2
 
 ## **Title:** Logic/Pathing
 
@@ -27,6 +27,8 @@ As a gamer, I want a story that will keep me engaged.
 **Units**: 6
 
 As a gamer, I want multiple endings so that the replayability is high.
+
+# **3.** Iteration 3
 
 ## **Title:** Artificial Intelligence
 
