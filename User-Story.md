@@ -28,8 +28,6 @@ As a gamer, I want a story that will keep me engaged.
 
 As a gamer, I want multiple endings so that the replayability is high.
 
-# **1.** Iteration 2
-
 ## **Title:** Artificial Intelligence
 
 **Priority:** 2
