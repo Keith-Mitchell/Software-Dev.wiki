@@ -28,11 +28,11 @@ As a gamer, I want a story that will keep me engaged.
 
 **Tasks**
 
-*Decide on a genre of story
+* Decide on a genre of story
 
-*Research the decided genre
+* Research the decided genre
 
-*Write a coherent story arc
+* Write a coherent story arc
 
 ## **Title:** Fluidity
 
@@ -58,7 +58,7 @@ As a gamer, I want multiple endings so that the replayability is high.
 
 **Tasks**
 
-*Work on more story arcs for the overall theme
+* Work on more story arcs for the overall theme
 
 ## **Title:** Randomization
 
@@ -70,7 +70,7 @@ As a gamer, I want the game to be different every time I play it so that the gam
 
 **Tasks**
 
-*Build a point based system to assign random elements and challenges to each game session
+* Build a point based system to assign random elements and challenges to each game session
 
 # **3.** Iteration 3
 
@@ -84,4 +84,4 @@ As a stakeholder, I want an AI enabled so that the end-user is challenged.
 
 **Tasks**
 
-*Build an AI capable of interfering with the interactions the end-user makes within the game.
+* Build an AI capable of interfering with the interactions the end-user makes within the game.
