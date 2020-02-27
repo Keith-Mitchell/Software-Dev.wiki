@@ -10,6 +10,14 @@ User Stories and Prioritization
 
 As an end-user, I want an easy-to-use interface so that I can keep my mind on the game.
 
+**Tasks**
+
+* Research popular text-based games to build a better mental image of the UI
+
+* Build the splash screen
+
+* Build the main-screen UI based off of the research
+
 ## **Title:** Story Creation
 
 **Priority:** 1
